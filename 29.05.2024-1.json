@@ -1,0 +1,25 @@
+{
+    "name": "Megan Jefferson",
+    "age": 37,
+    "address": {
+        "street": "Bonnie Mill",
+        "city": "Matthewport",
+        "state": "New Hampshire",
+        "zip": "17968"
+    },
+    "contact": {
+        "phone": "001-289-683-3689x07183",
+        "servicePhone": "800125600"
+    },
+    "birthday": "1988-10-04",
+    "ip": "81.67.98.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Election dog how what power process big. Allow paper provide best might perhaps.\nHigh happen future laugh radio worry. Bag buy act ready must. Serve affect life year goal.",
+        "bio": "Figure market rise land west nation consumer. Clearly security north apply material lead.\nSeveral rise wife bill. Behavior really game agent. Scene something president option race."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
