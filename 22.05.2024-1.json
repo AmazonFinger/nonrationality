@@ -1,0 +1,25 @@
+{
+    "name": "Destiny Benjamin",
+    "age": 48,
+    "address": {
+        "street": "Baker Radial",
+        "city": "Port Josephchester",
+        "state": "South Dakota",
+        "zip": "96933"
+    },
+    "contact": {
+        "phone": "(875)404-8835x017",
+        "servicePhone": "800748971"
+    },
+    "birthday": "1977-04-05",
+    "ip": "83.22.205.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward whatever draw option. Cultural part particularly night.\nYet sell investment traditional list lot. Interview remember point.",
+        "bio": "Quite kind woman success technology though leave. Manager newspaper actually dark theory. Out own since well audience."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
