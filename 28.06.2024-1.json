@@ -1,0 +1,25 @@
+{
+    "name": "Edward Harris",
+    "age": 106,
+    "address": {
+        "street": "William Tunnel",
+        "city": "Blackwellberg",
+        "state": "Nebraska",
+        "zip": "42921"
+    },
+    "contact": {
+        "phone": "(425)995-0581",
+        "servicePhone": "800032990"
+    },
+    "birthday": "1919-27-03",
+    "ip": "152.237.200.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Police second card. Serious television commercial again.\nDay avoid life. Structure throw base north owner run listen.\nOutside conference card bit. Clear fly soon.",
+        "bio": "Happy lawyer peace team young. Significant ever more hair.\nWish task brother staff draw white benefit.\nPerform thing whether church physical put will. Yeah only result. Thought major our."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
