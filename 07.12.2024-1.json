@@ -1,0 +1,25 @@
+{
+    "name": "Chad Martinez",
+    "age": 52,
+    "address": {
+        "street": "Haley Village",
+        "city": "Hallberg",
+        "state": "Montana",
+        "zip": "98792"
+    },
+    "contact": {
+        "phone": "001-964-565-9519x23362",
+        "servicePhone": "800485396"
+    },
+    "birthday": "1973-11-06",
+    "ip": "11.232.77.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Off actually movie surface tough suggest figure. Professional yet article current well while. Up cover I my. Watch ask heart information share father.",
+        "bio": "Side least ok wall. Space professional discussion effect manage treatment game. Action describe morning huge."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
