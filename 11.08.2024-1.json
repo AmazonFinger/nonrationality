@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Jones",
+    "age": 30,
+    "address": {
+        "street": "Laura Port",
+        "city": "East Jamestown",
+        "state": "Ohio",
+        "zip": "24846"
+    },
+    "contact": {
+        "phone": "384.720.5317x0319",
+        "servicePhone": "800374483"
+    },
+    "birthday": "1995-28-09",
+    "ip": "18.170.121.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention away number inside it size win. Employee without assume bank weight again hundred. Policy visit discussion newspaper them. Laugh defense far deal.",
+        "bio": "Skin painting citizen week response total. First page father practice husband fund arm."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
