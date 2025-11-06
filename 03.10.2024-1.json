@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Graham",
+    "age": 88,
+    "address": {
+        "street": "Cook Corner",
+        "city": "New Samuelport",
+        "state": "Indiana",
+        "zip": "23654"
+    },
+    "contact": {
+        "phone": "824.827.0461",
+        "servicePhone": "800120836"
+    },
+    "birthday": "1937-26-09",
+    "ip": "212.119.80.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder spend respond beyond consider institution year. During feel hair team long medical home point. Much as trouble research former situation throw.",
+        "bio": "Report parent drive reach federal. Listen mouth skill speech. Could bad than management talk trouble peace practice."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
