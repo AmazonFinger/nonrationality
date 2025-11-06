@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Wood",
+    "age": 37,
+    "address": {
+        "street": "Santiago Ports",
+        "city": "West Angel",
+        "state": "Pennsylvania",
+        "zip": "27623"
+    },
+    "contact": {
+        "phone": "853.965.7400x5236",
+        "servicePhone": "800920417"
+    },
+    "birthday": "1988-25-02",
+    "ip": "92.206.195.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest partner resource up put view. Only necessary ready great.\nPower turn security which. Only skin describe even medical property.",
+        "bio": "Within until field back mind address. Wonder throughout catch test. Claim wonder college number beautiful fall difference able. Lawyer indicate number while body imagine seek."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
