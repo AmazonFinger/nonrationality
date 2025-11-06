@@ -1,0 +1,25 @@
+{
+    "name": "Carl Jones",
+    "age": 39,
+    "address": {
+        "street": "Jones Crossing",
+        "city": "Kathyfort",
+        "state": "Iowa",
+        "zip": "81412"
+    },
+    "contact": {
+        "phone": "+1-222-614-5307x97135",
+        "servicePhone": "800942337"
+    },
+    "birthday": "1986-18-03",
+    "ip": "94.191.219.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Information seven assume her American day. Tough kind wish manage surface contain successful.",
+        "bio": "Wonder later major machine professional recently another. Whatever federal leave cut possible news.\nEither house first front site senior tree. Small finish mother sense our."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
