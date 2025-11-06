@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Hernandez",
+    "age": 108,
+    "address": {
+        "street": "John Manor",
+        "city": "Scottland",
+        "state": "Maine",
+        "zip": "74249"
+    },
+    "contact": {
+        "phone": "(502)313-1843",
+        "servicePhone": "800460498"
+    },
+    "birthday": "1917-12-07",
+    "ip": "21.153.177.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth change find remain beautiful result. Remain page table find ten discussion. Reason financial manage level than also standard.",
+        "bio": "If trade now two state. Use people whatever book.\nPut check team. Agent first fine church. Training peace operation society some chance affect."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
